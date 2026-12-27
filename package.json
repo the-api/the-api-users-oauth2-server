@@ -1,6 +1,6 @@
 {
   "name": "the-api-users-oauth2-server",
-  "version": "0.1.2",
+  "version": "0.1.4",
   "description": "OAuth2 and OpenID Connect server for the-api-users",
   "type": "module",
   "license": "MIT",
@@ -29,7 +29,7 @@
   "dependencies": {
     "hono": "^4.12.2",
     "jose": "^6.1.0",
-    "the-api-routings": "^0.14.1"
+    "the-api-routings": "^0.14.2"
   },
   "peerDependencies": {
     "the-api": "^23.0.2",
@@ -41,9 +41,9 @@
     "@types/bun": "^1.3.11",
     "@types/node": "^25.5.0",
     "typescript": "^5.9.3",
-    "the-api": "^22.13.1",
-    "the-api-users": "^0.10.1",
-    "the-api-roles": "^1.1.2",
+    "the-api": "^23.0.3",
+    "the-api-users": "^0.11.2",
+    "the-api-roles": "^1.1.4",
     "knex": "^3.1.0",
     "pg": "^8.19.0"
   },
