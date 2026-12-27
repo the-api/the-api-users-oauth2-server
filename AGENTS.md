@@ -1,5 +1,11 @@
 # AGENTS.md
 
+Register the users and OAuth migration directories once. TheAPI applies
+pending migrations at DB startup. Register delegated resources before mount.
+Keep protocol responses independent of CRUD definitions and relations.
+
+See the [application guide](https://github.com/the-api/the-api/blob/main/AI.md) and the sibling `the-api/AI.md` in a local checkout.
+
 This package adds an optional OAuth2 authorization server and an OpenID Connect
 authorization-code flow to `the-api-users`. Read README.md before changing its
 public API. Do not duplicate user registration, password hashing, email

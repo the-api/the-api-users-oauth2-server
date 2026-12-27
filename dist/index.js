@@ -789,10 +789,10 @@ function createOAuthServer(options) {
   return server;
 }
 export {
-  renderLogin,
-  renderConsent,
-  migrationUpdateDir,
-  migrationDir,
+  createOAuthServer,
   escapeHtml,
-  createOAuthServer
+  migrationDir,
+  migrationUpdateDir,
+  renderConsent,
+  renderLogin
 };
